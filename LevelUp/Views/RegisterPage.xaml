@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LevelUp.Views.RegisterPage"
+             Title="Skapa konto"
+             BackgroundColor="#0F0F17">
+
+    <VerticalStackLayout Padding="40"
+                         Spacing="20"
+                         VerticalOptions="Center">
+
+        <Label Text="Skapa konto"
+               FontSize="40"
+               FontAttributes="Bold"
+               TextColor="#A855F7"
+               HorizontalOptions="Center"
+               Margin="0,0,0,30"/>
+
+        
+        <Frame BackgroundColor="#1A1A27"
+               CornerRadius="12"
+               Padding="4"
+               BorderColor="#333">
+            <Entry x:Name="UsernameEntry"
+                   Placeholder="Välj användarnamn"
+                   BackgroundColor="Transparent"
+                   TextColor="White"
+                   PlaceholderColor="#777"
+                   HeightRequest="48"
+                   Margin="8,0"/>
+        </Frame>
+
+        
+        <Frame BackgroundColor="#1A1A27"
+               CornerRadius="12"
+               Padding="4"
+               BorderColor="#333">
+            <Grid ColumnDefinitions="*, Auto">
+                <Entry x:Name="PasswordEntry"
+                       Placeholder="Välj lösenord"
+                       IsPassword="True"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       PlaceholderColor="#777"
+                       HeightRequest="48"
+                       Margin="8,0"/>
+                <Button Grid.Column="1"
+                        x:Name="EyeButton"
+                        Text="👁"
+                        Clicked="OnEyeClicked"
+                        BackgroundColor="Transparent"
+                        TextColor="#777"
+                        FontSize="18"
+                        WidthRequest="48"
+                        HeightRequest="48"/>
+            </Grid>
+        </Frame>
+
+       
+        <Frame BackgroundColor="#1A1A27"
+               CornerRadius="12"
+               Padding="4"
+               BorderColor="#333">
+            <Grid ColumnDefinitions="*, Auto">
+                <Entry x:Name="ConfirmPasswordEntry"
+                       Placeholder="Bekräfta lösenord"
+                       IsPassword="True"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       PlaceholderColor="#777"
+                       HeightRequest="48"
+                       Margin="8,0"/>
+                <Button Grid.Column="1"
+                        x:Name="EyeConfirmButton"
+                        Text="👁"
+                        Clicked="OnEyeConfirmClicked"
+                        BackgroundColor="Transparent"
+                        TextColor="#777"
+                        FontSize="18"
+                        WidthRequest="48"
+                        HeightRequest="48"/>
+            </Grid>
+        </Frame>
+
+        <Label x:Name="ErrorLabel"
+               Text=""
+               TextColor="#E74C3C"
+               FontSize="14"
+               HorizontalOptions="Center"
+               IsVisible="False"/>
+
+        <Button Text="Skapa konto"
+                Clicked="OnCreateClicked"
+                BackgroundColor="#A855F7"
+                TextColor="White"
+                FontSize="18"
+                FontAttributes="Bold"
+                HeightRequest="56"
+                CornerRadius="12"
+                Margin="0,10,0,0"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

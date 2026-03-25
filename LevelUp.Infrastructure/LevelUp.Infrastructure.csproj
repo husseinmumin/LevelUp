@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LevelUp.Application\LevelUp.Application.csproj" />
+    <ProjectReference Include="..\LevelUp.Domain\LevelUp.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

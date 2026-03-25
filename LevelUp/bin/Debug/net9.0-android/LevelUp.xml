@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LevelUp</name>
+    </assembly>
+    <members>
+        <member name="T:LevelUp.ViewModels.AvatarCreatorViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.Avatar">
+            <inheritdoc cref="F:LevelUp.ViewModels.AvatarCreatorViewModel.avatar"/>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.Drawable">
+            <inheritdoc cref="F:LevelUp.ViewModels.AvatarCreatorViewModel.drawable"/>
+        </member>
+        <member name="M:LevelUp.ViewModels.AvatarCreatorViewModel.OnAvatarChanged(LevelUp.Domain.Models.Avatar)">
+            <summary>Executes the logic for when <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.Avatar"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.Avatar"/> is changed.</remarks>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.saveAvatarCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SaveAvatarCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SaveAvatarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SaveAvatar"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setSkinLightCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinLightCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinLightCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinLight"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setSkinMediumCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinMediumCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinMediumCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinMedium"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setSkinDarkCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinDarkCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinDarkCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetSkinDark"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setHairDarkCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairDarkCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairDarkCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairDark"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setHairBlondCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairBlondCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairBlondCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairBlond"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setHairRedCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairRedCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairRedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetHairRed"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setEyeBlueCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBlueCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBlueCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBlue"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setEyeGreenCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeGreenCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeGreenCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeGreen"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setEyeBrownCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBrownCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBrownCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetEyeBrown"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setClothingBlueCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingBlueCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingBlueCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingBlue"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setClothingRedCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingRedCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingRedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingRed"/>.</summary>
+        </member>
+        <member name="F:LevelUp.ViewModels.AvatarCreatorViewModel.setClothingGreenCommand">
+            <summary>The backing field for <see cref="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingGreenCommand"/>.</summary>
+        </member>
+        <member name="P:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingGreenCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LevelUp.ViewModels.AvatarCreatorViewModel.SetClothingGreen"/>.</summary>
+        </member>
+        <member name="T:LevelUp.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Avatar">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Avatar" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Drawable">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Drawable" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Avatar">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Avatar" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Drawable">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Drawable" generated properties.</summary>
+        </member>
+    </members>
+</doc>

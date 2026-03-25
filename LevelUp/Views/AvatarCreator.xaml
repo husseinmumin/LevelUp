@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:LevelUp.ViewModels"
+             x:Class="LevelUp.Views.AvatarCreator"
+             Title="Skapa Avatar">
+
+    <ContentPage.BindingContext>
+        <vm:AvatarCreatorViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="20">
+
+            
+            <GraphicsView x:Name="AvatarView"
+              Drawable="{Binding Drawable}"
+                          HeightRequest="260"
+                          WidthRequest="260"
+                          HorizontalOptions="Center" />
+
+            
+            <Label Text="Hudfärg" FontSize="16" FontAttributes="Bold" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Ljus"  Command="{Binding SetSkinLightCommand}"  BackgroundColor="#FFDCB9" TextColor="#333" CornerRadius="8" />
+                <Button Text="Mellan" Command="{Binding SetSkinMediumCommand}" BackgroundColor="#C68642" TextColor="White" CornerRadius="8" />
+                <Button Text="Mörk"  Command="{Binding SetSkinDarkCommand}"   BackgroundColor="#8D5524" TextColor="White" CornerRadius="8" />
+            </HorizontalStackLayout>
+
+            
+            <Label Text="Hårfärg" FontSize="16" FontAttributes="Bold" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Mörkt" Command="{Binding SetHairDarkCommand}"  BackgroundColor="#3C2260" TextColor="White" CornerRadius="8" />
+                <Button Text="Blont" Command="{Binding SetHairBlondCommand}" BackgroundColor="#D4A843" TextColor="White" CornerRadius="8" />
+                <Button Text="Rött"  Command="{Binding SetHairRedCommand}"   BackgroundColor="#B83A20" TextColor="White" CornerRadius="8" />
+            </HorizontalStackLayout>
+                                                                                                                                                    
+            
+            <Label Text="Ögonfärg" FontSize="16" FontAttributes="Bold" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Blå"  Command="{Binding SetEyeBlueCommand}"  BackgroundColor="#5A8CD2" TextColor="White" CornerRadius="8" />
+                <Button Text="Grön" Command="{Binding SetEyeGreenCommand}" BackgroundColor="#3A9A5C" TextColor="White" CornerRadius="8" />
+                <Button Text="Brun" Command="{Binding SetEyeBrownCommand}" BackgroundColor="#7A4A2A" TextColor="White" CornerRadius="8" />
+            </HorizontalStackLayout>
+
+            
+            <Label Text="Klädsel" FontSize="16" FontAttributes="Bold" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Blå"  Command="{Binding SetClothingBlueCommand}"  BackgroundColor="#506ECC" TextColor="White" CornerRadius="8" />
+                <Button Text="Röd"  Command="{Binding SetClothingRedCommand}"   BackgroundColor="#CC5050" TextColor="White" CornerRadius="8" />
+                <Button Text="Grön" Command="{Binding SetClothingGreenCommand}" BackgroundColor="#4A9A5A" TextColor="White" CornerRadius="8" />
+            </HorizontalStackLayout>
+
+            
+            <Button Text="Spara avatar"
+                    Command="{Binding SaveAvatarCommand}"
+                    BackgroundColor="#2ECC71"
+                    TextColor="White"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    HeightRequest="60"
+                    CornerRadius="12"
+                    Margin="0,10,0,20" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,125 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "LevelUp.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "LevelUp.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/LevelUp.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/LevelUp.Application.dll": {}
+        }
+      },
+      "LevelUp.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/LevelUp.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/LevelUp.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LevelUp.Application/1.0.0": {
+      "type": "project",
+      "path": "../LevelUp.Application/LevelUp.Application.csproj",
+      "msbuildProject": "../LevelUp.Application/LevelUp.Application.csproj"
+    },
+    "LevelUp.Domain/1.0.0": {
+      "type": "project",
+      "path": "../LevelUp.Domain/LevelUp.Domain.csproj",
+      "msbuildProject": "../LevelUp.Domain/LevelUp.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "LevelUp.Application >= 1.0.0",
+      "LevelUp.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\husse\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Infrastructure\\LevelUp.Infrastructure.csproj",
+      "projectName": "LevelUp.Infrastructure",
+      "projectPath": "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Infrastructure\\LevelUp.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\husse\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\husse\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Application\\LevelUp.Application.csproj": {
+              "projectPath": "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Application\\LevelUp.Application.csproj"
+            },
+            "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Domain\\LevelUp.Domain.csproj": {
+              "projectPath": "C:\\Users\\husse\\Documents\\Skola\\LevelUp\\LevelUp.Domain\\LevelUp.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

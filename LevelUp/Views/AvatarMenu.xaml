@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LevelUp.Views.AvatarMenu">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Profil"        Clicked="OnProfilClicked" />
+        <ToolbarItem Text="Inställningar" Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+
+        <Grid RowDefinitions="Auto, Auto, Auto, *, Auto" Padding="24">
+
+            
+            <Label Grid.Row="0"
+                   Text="|_||\|   |_||\|_"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   TextColor="#A855F7"
+                   FontFamily="Courier New"
+                   HorizontalOptions="Start"
+                   Margin="0,10,0,10"/>
+
+            
+            <VerticalStackLayout Grid.Row="1" Spacing="6" Margin="0,0,0,8">
+
+                <Grid ColumnDefinitions="*, Auto">
+                    <Label x:Name="LevelLabel"
+                           Text="Level 1"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+                    <Label x:Name="XPLabel"
+                           Grid.Column="1"
+                           Text="0 / 100 XP"
+                           FontSize="14"
+                           TextColor="#AAAAAA"
+                           VerticalOptions="Center" />
+                </Grid>
+
+                <Grid HeightRequest="18">
+                    <BoxView BackgroundColor="#333333"
+                             CornerRadius="9"
+                             HeightRequest="18" />
+                    <BoxView x:Name="XPBar"
+                             BackgroundColor="#A855F7"
+                             CornerRadius="9"
+                             HeightRequest="18"
+                             WidthRequest="0"
+                             HorizontalOptions="Start" />
+                </Grid>
+
+            </VerticalStackLayout>
+
+            
+            <Label Grid.Row="2"
+                   x:Name="UsernameLabel"
+                   Text=""
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="#A855F7"
+                   HorizontalOptions="Center"
+                   Margin="0,8,0,8" />
+
+            
+            <GraphicsView x:Name="AvatarView"
+                          Grid.Row="3"
+                          HorizontalOptions="Center"
+                          VerticalOptions="Center"
+                          HeightRequest="300"
+                          WidthRequest="300" />
+
+            
+            <Grid Grid.Row="4"
+                  ColumnDefinitions="*, *"
+                  ColumnSpacing="12"
+                  Margin="0,0,0,20">
+
+                <Button Grid.Column="0"
+                        Text="Daily Quest"
+                        Clicked="OnQuestClicked"
+                        BackgroundColor="#6A5ACD"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        HeightRequest="60"
+                        CornerRadius="12" />
+
+                <Button Grid.Column="1"
+                        Text="My Quests"
+                        Clicked="OnMyQuestsClicked"
+                        BackgroundColor="#E74C3C"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        HeightRequest="60"
+                        CornerRadius="12" />
+
+            </Grid>
+
+        </Grid>
+
+        
+        <Grid x:Name="LevelUpOverlay"
+              IsVisible="False"
+              BackgroundColor="#CC000000">
+            <VerticalStackLayout
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                Spacing="16">
+                <BoxView x:Name="GlowCircle"
+                         Color="#A855F7"
+                         CornerRadius="150"
+                         WidthRequest="300"
+                         HeightRequest="300"
+                         Opacity="0"
+                         HorizontalOptions="Center" />
+                <Label x:Name="LevelUpTitle"
+                       Text="LEVEL UP!"
+                       FontSize="52"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center"
+                       Opacity="0" />
+                <Label x:Name="LevelUpSubtitle"
+                       Text="Level 2"
+                       FontSize="28"
+                       TextColor="#A855F7"
+                       HorizontalOptions="Center"
+                       Opacity="0" />
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+
+</ContentPage>

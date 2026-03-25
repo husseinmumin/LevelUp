@@ -1,0 +1,11 @@
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\bin\Debug\net9.0\LevelUp.Domain.deps.json
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\bin\Debug\net9.0\LevelUp.Domain.dll
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\bin\Debug\net9.0\LevelUp.Domain.pdb
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.AssemblyInfoInputs.cache
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.AssemblyInfo.cs
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.dll
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\refint\LevelUp.Domain.dll
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\LevelUp.Domain.pdb
+C:\Users\husse\Documents\Skola\LevelUp\LevelUp.Domain\obj\Debug\net9.0\ref\LevelUp.Domain.dll

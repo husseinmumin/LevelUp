@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LevelUp.Views.QuestMenu"
+             Title="Daily Quest"
+             BackgroundColor="#0F0F17">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="30">
+
+
+            <Frame Padding="22"
+                   Margin="0,5"
+                   BackgroundColor="#1A1A27"
+                   CornerRadius="18"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="14">
+
+                    
+                    <Label Text="{Binding DailyQuest.Title}"
+                           FontSize="22"
+                           TextColor="White"
+                           FontAttributes="Bold"/>
+                    <Label Text="{Binding DailyQuest.Description}"
+                           FontSize="15"
+                           TextColor="#CCCCCC"
+                           Margin="0,0,0,10"/>
+
+                    <Label Text="{Binding DailyQuest.RewardXP, StringFormat='+{0} XP'}"
+                           FontSize="16"
+                           TextColor="#A855F7"
+                           FontAttributes="Bold"/>
+
+                    
+                    <Grid ColumnDefinitions="*, Auto" ColumnSpacing="16">
+
+                        <Grid Grid.Column="0"
+                              ColumnDefinitions="*,*"
+                              RowDefinitions="Auto,Auto,Auto,Auto"
+                              ColumnSpacing="10"
+                              RowSpacing="10">
+                            <Label Text="Pushups:"  Grid.Row="0" Grid.Column="0" TextColor="#BBBBBB"/>
+                            <Label Text="{Binding DailyQuest.Pushups}" Grid.Row="0" Grid.Column="1" TextColor="White"/>
+                            <Label Text="Situps:"   Grid.Row="1" Grid.Column="0" TextColor="#BBBBBB"/>
+                            <Label Text="{Binding DailyQuest.Situps}"  Grid.Row="1" Grid.Column="1" TextColor="White"/>
+                            <Label Text="Squats:"   Grid.Row="2" Grid.Column="0" TextColor="#BBBBBB"/>
+                            <Label Text="{Binding DailyQuest.Squats}"  Grid.Row="2" Grid.Column="1" TextColor="White"/>
+                            <Label Text="Run (km):" Grid.Row="3" Grid.Column="0" TextColor="#BBBBBB"/>
+                            <Label Text="{Binding RunDistanceKm, StringFormat='{0:F1}'}"
+                                   Grid.Row="3" Grid.Column="1" TextColor="White"/>
+                        </Grid>
+
+                        
+                        <Frame Grid.Column="1"
+                               IsVisible="{Binding TimerVisible}"
+                               BackgroundColor="#12121C"
+                               CornerRadius="12"
+                               Padding="16"
+                               BorderColor="#E74C3C"
+                               WidthRequest="160"
+                               VerticalOptions="Center">
+                            <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+                                <Label Text="Waiting time"
+                                       FontSize="12"
+                                       TextColor="#AAAAAA"
+                                       HorizontalOptions="Center"/>
+                                <Label Text="{Binding CountdownText}"
+                                       FontSize="28"
+                                       FontAttributes="Bold"
+                                       TextColor="#E74C3C"
+                                       HorizontalOptions="Center"/>
+                            </VerticalStackLayout>
+                        </Frame>
+
+                    </Grid>
+
+                    
+                    <Button Text="Complete Daily Quest"
+                            Clicked="OnDailyCompleteClicked"
+                            BackgroundColor="#6A5ACD"
+                            TextColor="White"
+                            CornerRadius="12"
+                            Margin="0,15,0,0"
+                            HeightRequest="55"
+                            FontAttributes="Bold"
+                            IsEnabled="{Binding DailyQuestAvailable}"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

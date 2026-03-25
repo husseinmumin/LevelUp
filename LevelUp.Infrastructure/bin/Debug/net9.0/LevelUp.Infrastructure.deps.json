@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "LevelUp.Infrastructure/1.0.0": {
+        "dependencies": {
+          "LevelUp.Application": "1.0.0",
+          "LevelUp.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LevelUp.Infrastructure.dll": {}
+        }
+      },
+      "LevelUp.Application/1.0.0": {
+        "dependencies": {
+          "LevelUp.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LevelUp.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LevelUp.Domain/1.0.0": {
+        "runtime": {
+          "LevelUp.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LevelUp.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LevelUp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LevelUp.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
